@@ -20,7 +20,6 @@ COPY src/ /var/www/src/
 RUN chown -R www-data:www-data /var/www/html /var/www/src
 
 # Configure Apache to listen on Render's assigned port
-# Defaults to 10000 if PORT is not set
 RUN printf '%s\n' \
    '#!/bin/sh' \
    'set -eu' \
@@ -31,8 +30,6 @@ RUN printf '%s\n' \
    > /usr/local/bin/render-entrypoint \
    && chmod +x /usr/local/bin/render-entrypoint
 
-# Document the default container port
 EXPOSE 10000
 
-# Start Apache using Render's port
 CMD ["/usr/local/bin/render-entrypoint"]

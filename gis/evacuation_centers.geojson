@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tomas Oppus Municipal Gymnasium",
+        "barangay": "Bogo (Poblacion)",
+        "capacity": 350
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9785, 10.3065]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tomas Oppus Central School",
+        "barangay": "Banday (Poblacion)",
+        "capacity": 250
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9725, 10.3105]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SLSU – Tomas Oppus Campus Gymnasium",
+        "barangay": "San Isidro",
+        "capacity": 500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9792, 10.2908]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Canlupao Covered Court",
+        "barangay": "Canlupao",
+        "capacity": 200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9752, 10.2385]
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tomas Oppus Rural Health Unit (RHU)",
+        "barangay": "Bogo (Poblacion)",
+        "type": "RHU"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9776, 10.3052]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Isidro Barangay Health Station",
+        "barangay": "San Isidro",
+        "type": "Health Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9788, 10.2932]
+      }
+    }
+  ]
+}

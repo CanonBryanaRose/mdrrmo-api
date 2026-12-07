@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BFP Tomas Oppus Fire Station",
+        "barangay": "Cambite (Poblacion)",
+        "contact": "MDRRMO / BFP Hotline"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.9738, 10.3212]
+      }
+    }
+  ]
+}

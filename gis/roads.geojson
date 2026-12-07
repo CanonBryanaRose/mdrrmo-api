@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sogod – Maasin National Highway (Tomas Oppus Coastal Section)",
+        "road_type": "National Highway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [124.9722, 10.3328],
+          [124.9755, 10.3220],
+          [124.9762, 10.3114],
+          [124.9818, 10.3055],
+          [124.9822, 10.2960],
+          [124.9825, 10.2810],
+          [124.9838, 10.2640],
+          [124.9862, 10.2510],
+          [124.9802, 10.2400]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Poblacion – Anahawan – Cabascan Interior Road",
+        "road_type": "Municipal Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [124.9762, 10.3114],
+          [124.9685, 10.3095],
+          [124.9615, 10.3045],
+          [124.9530, 10.3110],
+          [124.9440, 10.3155]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Looc – Hinagtikan Upland Access Road",
+        "road_type": "Barangay Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [124.9838, 10.2680],
+          [124.9645, 10.2695],
+          [124.9502, 10.2728],
+          [124.9415, 10.2765]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone": "Poblacion Coastal & Lowland Flood Zone",
+        "hazard_level": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9745, 10.3125],
+            [124.9815, 10.3080],
+            [124.9822, 10.3015],
+            [124.9735, 10.2995],
+            [124.9715, 10.3075],
+            [124.9745, 10.3125]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone": "Canlupao – Ponong Coastal Flood Zone",
+        "hazard_level": "Moderate to High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9720, 10.2465],
+            [124.9845, 10.2455],
+            [124.9795, 10.2365],
+            [124.9705, 10.2360],
+            [124.9720, 10.2465]
+          ]
+        ]
+      }
+    }
+  ]
+}

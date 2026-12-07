@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone": "Hinagtikan – Rizal Upland Landslide Susceptibility Zone",
+        "hazard_level": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9185, 10.2850],
+            [124.9345, 10.2870],
+            [124.9385, 10.2735],
+            [124.9225, 10.2640],
+            [124.9145, 10.2730],
+            [124.9185, 10.2850]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone": "Carnaga – Cawayan Steep Slope Zone",
+        "hazard_level": "Moderate to High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9065, 10.3120],
+            [124.9255, 10.3105],
+            [124.9235, 10.2965],
+            [124.9085, 10.2980],
+            [124.9065, 10.3120]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tomas Oppus Municipal Hall Complex",
+        "category": "Government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9772, 10.3062],
+            [124.9781, 10.3062],
+            [124.9781, 10.3055],
+            [124.9772, 10.3055],
+            [124.9772, 10.3062]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SLSU – Tomas Oppus Main Academic Building",
+        "category": "School"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.9786, 10.2915],
+            [124.9798, 10.2915],
+            [124.9798, 10.2904],
+            [124.9786, 10.2904],
+            [124.9786, 10.2915]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@ declare(strict_types=1);
 */
 
 header('Content-Type: application/json; charset=utf-8');
-header('Access-Control-Allow-Origin: *');
+// No wildcard CORS: the Command Center calls this server-to-server through its Hatchable proxy.
 header('Access-Control-Allow-Methods: GET, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type, Authorization');
 header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
@@ -58,6 +58,38 @@ if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
    ]);
 }
 
+/**
+* Bearer-token check. Enforced whenever the INCIDENT_READ_TOKEN
+* environment variable is set on Render (recommended).
+*/
+$expectedToken = (string) getenv('INCIDENT_READ_TOKEN');
+
+if ($expectedToken !== '') {
+   $authHeader = $_SERVER['HTTP_AUTHORIZATION']
+       ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION']
+       ?? '';
+
+   if ($authHeader === '' && function_exists('getallheaders')) {
+       foreach (getallheaders() as $name => $value) {
+           if (strtolower((string) $name) === 'authorization') {
+               $authHeader = (string) $value;
+               break;
+           }
+       }
+   }
+
+   $provided = preg_match('/^Bearer\s+(.+)$/i', trim($authHeader), $m)
+       ? $m[1]
+       : '';
+
+   if (!hash_equals($expectedToken, $provided)) {
+       mdrrmoIncidentListResponse(401, [
+           'success' => false,
+           'message' => 'Unauthorized.'
+       ]);
+   }
+}
+
 try {
    /**
     * Load the PostgreSQL connection helper.
@@ -65,7 +97,7 @@ try {
     * Assumes the deployed structure places src/ at /var/www/src/.
     * Confirm this path against your Dockerfile.
     */
-   $databaseFile = dirname(_DIR_, 3)
+   $databaseFile = dirname(__DIR__, 3)
        . '/src/db_connection.php';
 
    if (
@@ -206,7 +238,8 @@ try {
        'success' => true,
        'message' => 'Emergency reports retrieved successfully.',
        'count' => count($incidents),
-       'data' => $incidents
+       'data' => $incidents,
+       'incidents' => $incidents
    ]);
 
 } catch (Throwable $e) {
